@@ -1,0 +1,20 @@
+PODS:
+  - imglyKit (11.10.2)
+  - PhotoEditorSDK (11.10.2):
+    - imglyKit (= 11.10.2)
+
+DEPENDENCIES:
+  - PhotoEditorSDK
+
+SPEC REPOS:
+  trunk:
+    - imglyKit
+    - PhotoEditorSDK
+
+SPEC CHECKSUMS:
+  imglyKit: 0e5afb6a03202228b17aa4e9a387d9c7f371a94c
+  PhotoEditorSDK: 8987e884655709757a7031f8407f505617a50fb8
+
+PODFILE CHECKSUM: ecdbc12067467bfafb0d5481589d9ae0be7d3cb8
+
+COCOAPODS: 1.15.2

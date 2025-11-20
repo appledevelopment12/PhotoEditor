@@ -1,0 +1,683 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		136D843BD6B6535B9C9E50BF62CBA9E1 /* PhotoEditorSDK */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 4EFED69D98053D2EFEE199BB13780A1D /* Build configuration list for PBXAggregateTarget "PhotoEditorSDK" */;
+			buildPhases = (
+				76D7805706A3DF39B352068A99C2D2CF /* [CP] Copy XCFrameworks */,
+			);
+			dependencies = (
+				6D0D4A2313736F1BAF6E0CA67EDC4AFE /* PBXTargetDependency */,
+			);
+			name = PhotoEditorSDK;
+			productName = PhotoEditorSDK;
+		};
+		F1AE19149EC41C0BB9462CF7DF127A3C /* imglyKit */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 48CF762F3B452F38614B2BAC588E3CFF /* Build configuration list for PBXAggregateTarget "imglyKit" */;
+			buildPhases = (
+				46E03DA2674EE028AB11F9730A31FC55 /* [CP] Copy XCFrameworks */,
+			);
+			dependencies = (
+			);
+			name = imglyKit;
+			productName = imglyKit;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		A24D7BBBAD794E9A692090BD3703BF42 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		AEFDE65C47939E7235D705E85B897D9A /* Pods-PhotoEditor-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 89D8D359622D11CE7FF26A82762570E3 /* Pods-PhotoEditor-dummy.m */; };
+		E16550009D3974C2FC9DA1B804C6DDBD /* Pods-PhotoEditor-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = F943A849812E71F1E29EC0C7B5ADBDF1 /* Pods-PhotoEditor-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		02F809AE591E423150CB99AEAE80DF26 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 136D843BD6B6535B9C9E50BF62CBA9E1;
+			remoteInfo = PhotoEditorSDK;
+		};
+		8467C92BC6D56D75D0ED830B16F460EE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F1AE19149EC41C0BB9462CF7DF127A3C;
+			remoteInfo = imglyKit;
+		};
+		DBECF3260EEC594E6307B4BA6287CF9F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F1AE19149EC41C0BB9462CF7DF127A3C;
+			remoteInfo = imglyKit;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		076E67A2541F760B5B7554135AEB69F4 /* Pods-PhotoEditor-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-PhotoEditor-acknowledgements.plist"; sourceTree = "<group>"; };
+		14224728D4E37E99399D9DC5BEA8F7FE /* PhotoEditorSDK.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:BM43T62KZ2:IMG.LY GmbH"; includeInIndex = 1; lastKnownFileType = wrapper.xcframework; path = PhotoEditorSDK.xcframework; sourceTree = "<group>"; };
+		19F44B906923BE5EDEF5262D2FD2C0B5 /* imglyKit.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = imglyKit.debug.xcconfig; sourceTree = "<group>"; };
+		36E5FCF1938C3F84F0BB59E515E43784 /* ImglyKit.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:BM43T62KZ2:IMG.LY GmbH"; includeInIndex = 1; lastKnownFileType = wrapper.xcframework; path = ImglyKit.xcframework; sourceTree = "<group>"; };
+		3BED53D1B175BA60BC1C43B7DCDCAC0E /* Pods-PhotoEditor-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-PhotoEditor-Info.plist"; sourceTree = "<group>"; };
+		426913D52FB447EB97C36A263063F3AA /* Pods-PhotoEditor-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-PhotoEditor-acknowledgements.markdown"; sourceTree = "<group>"; };
+		48BF56C05A892D3DC0B7153A01040EF4 /* Pods-PhotoEditor-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-PhotoEditor-frameworks.sh"; sourceTree = "<group>"; };
+		6C9D3EA80539CEE4F993FB4AC49016D1 /* PhotoEditorSDK.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = PhotoEditorSDK.debug.xcconfig; sourceTree = "<group>"; };
+		73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		7900FA65CE526D15811D0C1C649C1909 /* PhotoEditorSDK.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = PhotoEditorSDK.release.xcconfig; sourceTree = "<group>"; };
+		83A3AD6BEF4CBE9AD632BFA4B17A9EE1 /* Pods-PhotoEditor.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-PhotoEditor.release.xcconfig"; sourceTree = "<group>"; };
+		89D8D359622D11CE7FF26A82762570E3 /* Pods-PhotoEditor-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-PhotoEditor-dummy.m"; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		AE89BE86C1A67D091D52F2B403900DBC /* imglyKit.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = imglyKit.release.xcconfig; sourceTree = "<group>"; };
+		AE8FE8B7E8848971BACE6092AE5788F9 /* Pods-PhotoEditor.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-PhotoEditor.debug.xcconfig"; sourceTree = "<group>"; };
+		B5C76F0D64C0533C44478079CF6B04C1 /* imglyKit-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "imglyKit-xcframeworks.sh"; sourceTree = "<group>"; };
+		BE76F1A7517ABFF52700AAE6DB98D172 /* Pods-PhotoEditor.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-PhotoEditor.modulemap"; sourceTree = "<group>"; };
+		DF9C89519A49548256A834BCC5C1E9CC /* Pods_PhotoEditor.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_PhotoEditor.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		E868D9A2DDF12CA4BDA5E22389C57EB1 /* PhotoEditorSDK-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "PhotoEditorSDK-xcframeworks.sh"; sourceTree = "<group>"; };
+		F943A849812E71F1E29EC0C7B5ADBDF1 /* Pods-PhotoEditor-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-PhotoEditor-umbrella.h"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1342DF9EEF1E407E25704A3751285971 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A24D7BBBAD794E9A692090BD3703BF42 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1E9F493A24ACC647D30F104CD136A4EB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DF9C89519A49548256A834BCC5C1E9CC /* Pods_PhotoEditor.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4AE0CEF563081923F574FAAC69C03613 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				96978C4F490E848AFB015BA94D836F43 /* imglyKit */,
+				5B18F668D9BF2A04A3BE616408A59231 /* PhotoEditorSDK */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		4FFC397CDE8D7B28D3652ECAA04BB74A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				36E5FCF1938C3F84F0BB59E515E43784 /* ImglyKit.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		578452D2E740E91742655AC8F1636D1F /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		5B18F668D9BF2A04A3BE616408A59231 /* PhotoEditorSDK */ = {
+			isa = PBXGroup;
+			children = (
+				A8528B8F3DAF57E90D4712ADC33EFBAB /* Frameworks */,
+				F12C7293E7E3447A6684ED88849F7262 /* Support Files */,
+			);
+			path = PhotoEditorSDK;
+			sourceTree = "<group>";
+		};
+		756DBAFE0E5CF9837577DD54CD35224E /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				B5C76F0D64C0533C44478079CF6B04C1 /* imglyKit-xcframeworks.sh */,
+				19F44B906923BE5EDEF5262D2FD2C0B5 /* imglyKit.debug.xcconfig */,
+				AE89BE86C1A67D091D52F2B403900DBC /* imglyKit.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/imglyKit";
+			sourceTree = "<group>";
+		};
+		96978C4F490E848AFB015BA94D836F43 /* imglyKit */ = {
+			isa = PBXGroup;
+			children = (
+				4FFC397CDE8D7B28D3652ECAA04BB74A /* Frameworks */,
+				756DBAFE0E5CF9837577DD54CD35224E /* Support Files */,
+			);
+			path = imglyKit;
+			sourceTree = "<group>";
+		};
+		A8528B8F3DAF57E90D4712ADC33EFBAB /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				14224728D4E37E99399D9DC5BEA8F7FE /* PhotoEditorSDK.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		AF3E12605420C2A01B371EC7ACDE480E /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				F869A2299DF7AA35EE9DD93607D81199 /* Pods-PhotoEditor */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				4AE0CEF563081923F574FAAC69C03613 /* Pods */,
+				1E9F493A24ACC647D30F104CD136A4EB /* Products */,
+				AF3E12605420C2A01B371EC7ACDE480E /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				578452D2E740E91742655AC8F1636D1F /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F12C7293E7E3447A6684ED88849F7262 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				E868D9A2DDF12CA4BDA5E22389C57EB1 /* PhotoEditorSDK-xcframeworks.sh */,
+				6C9D3EA80539CEE4F993FB4AC49016D1 /* PhotoEditorSDK.debug.xcconfig */,
+				7900FA65CE526D15811D0C1C649C1909 /* PhotoEditorSDK.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/PhotoEditorSDK";
+			sourceTree = "<group>";
+		};
+		F869A2299DF7AA35EE9DD93607D81199 /* Pods-PhotoEditor */ = {
+			isa = PBXGroup;
+			children = (
+				BE76F1A7517ABFF52700AAE6DB98D172 /* Pods-PhotoEditor.modulemap */,
+				426913D52FB447EB97C36A263063F3AA /* Pods-PhotoEditor-acknowledgements.markdown */,
+				076E67A2541F760B5B7554135AEB69F4 /* Pods-PhotoEditor-acknowledgements.plist */,
+				89D8D359622D11CE7FF26A82762570E3 /* Pods-PhotoEditor-dummy.m */,
+				48BF56C05A892D3DC0B7153A01040EF4 /* Pods-PhotoEditor-frameworks.sh */,
+				3BED53D1B175BA60BC1C43B7DCDCAC0E /* Pods-PhotoEditor-Info.plist */,
+				F943A849812E71F1E29EC0C7B5ADBDF1 /* Pods-PhotoEditor-umbrella.h */,
+				AE8FE8B7E8848971BACE6092AE5788F9 /* Pods-PhotoEditor.debug.xcconfig */,
+				83A3AD6BEF4CBE9AD632BFA4B17A9EE1 /* Pods-PhotoEditor.release.xcconfig */,
+			);
+			name = "Pods-PhotoEditor";
+			path = "Target Support Files/Pods-PhotoEditor";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		6D400DBED3C5F017026D9005EC558506 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E16550009D3974C2FC9DA1B804C6DDBD /* Pods-PhotoEditor-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		6C1E59692F0135280B6C6314CD2C754E /* Pods-PhotoEditor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A7B140FF3E074614E3CFFF252D34F23E /* Build configuration list for PBXNativeTarget "Pods-PhotoEditor" */;
+			buildPhases = (
+				6D400DBED3C5F017026D9005EC558506 /* Headers */,
+				EC3829E50AA6ECBDE1D658E652E6E88C /* Sources */,
+				1342DF9EEF1E407E25704A3751285971 /* Frameworks */,
+				616B342AB0D0C6C03E4CA140ED9F2698 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				11506E99521EA639B2B8EF45AFE587BE /* PBXTargetDependency */,
+				DCDCD488682278C94D704B15CF75D881 /* PBXTargetDependency */,
+			);
+			name = "Pods-PhotoEditor";
+			productName = Pods_PhotoEditor;
+			productReference = DF9C89519A49548256A834BCC5C1E9CC /* Pods_PhotoEditor.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = 1E9F493A24ACC647D30F104CD136A4EB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F1AE19149EC41C0BB9462CF7DF127A3C /* imglyKit */,
+				136D843BD6B6535B9C9E50BF62CBA9E1 /* PhotoEditorSDK */,
+				6C1E59692F0135280B6C6314CD2C754E /* Pods-PhotoEditor */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		616B342AB0D0C6C03E4CA140ED9F2698 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		46E03DA2674EE028AB11F9730A31FC55 /* [CP] Copy XCFrameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/imglyKit/imglyKit-xcframeworks-input-files.xcfilelist",
+			);
+			name = "[CP] Copy XCFrameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/imglyKit/imglyKit-xcframeworks-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/imglyKit/imglyKit-xcframeworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		76D7805706A3DF39B352068A99C2D2CF /* [CP] Copy XCFrameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/PhotoEditorSDK/PhotoEditorSDK-xcframeworks-input-files.xcfilelist",
+			);
+			name = "[CP] Copy XCFrameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/PhotoEditorSDK/PhotoEditorSDK-xcframeworks-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/PhotoEditorSDK/PhotoEditorSDK-xcframeworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EC3829E50AA6ECBDE1D658E652E6E88C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AEFDE65C47939E7235D705E85B897D9A /* Pods-PhotoEditor-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		11506E99521EA639B2B8EF45AFE587BE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = PhotoEditorSDK;
+			target = 136D843BD6B6535B9C9E50BF62CBA9E1 /* PhotoEditorSDK */;
+			targetProxy = 02F809AE591E423150CB99AEAE80DF26 /* PBXContainerItemProxy */;
+		};
+		6D0D4A2313736F1BAF6E0CA67EDC4AFE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = imglyKit;
+			target = F1AE19149EC41C0BB9462CF7DF127A3C /* imglyKit */;
+			targetProxy = DBECF3260EEC594E6307B4BA6287CF9F /* PBXContainerItemProxy */;
+		};
+		DCDCD488682278C94D704B15CF75D881 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = imglyKit;
+			target = F1AE19149EC41C0BB9462CF7DF127A3C /* imglyKit */;
+			targetProxy = 8467C92BC6D56D75D0ED830B16F460EE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0B24B2E1802FB518B1F8D66114DCC04D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 83A3AD6BEF4CBE9AD632BFA4B17A9EE1 /* Pods-PhotoEditor.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-PhotoEditor/Pods-PhotoEditor-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-PhotoEditor/Pods-PhotoEditor.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		4836AED5DC34E77703B900DC3B8A7AA6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 19F44B906923BE5EDEF5262D2FD2C0B5 /* imglyKit.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		531AB9B51913EE274022D67EB63CB4E1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		636A2144026CD0658A5E0CDE9F3C83AF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AE8FE8B7E8848971BACE6092AE5788F9 /* Pods-PhotoEditor.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-PhotoEditor/Pods-PhotoEditor-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-PhotoEditor/Pods-PhotoEditor.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		A06A0B8B8C2AC1F57A3C67ACD4FEC0B3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		A5BADC9D9A22085A20AF07C651304F08 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AE89BE86C1A67D091D52F2B403900DBC /* imglyKit.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BE68D5EA1392ADFEA7DBE2B3E0A3A749 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6C9D3EA80539CEE4F993FB4AC49016D1 /* PhotoEditorSDK.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C91161C40328ED276AF05A11AC4A81A6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7900FA65CE526D15811D0C1C649C1909 /* PhotoEditorSDK.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A06A0B8B8C2AC1F57A3C67ACD4FEC0B3 /* Debug */,
+				531AB9B51913EE274022D67EB63CB4E1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		48CF762F3B452F38614B2BAC588E3CFF /* Build configuration list for PBXAggregateTarget "imglyKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4836AED5DC34E77703B900DC3B8A7AA6 /* Debug */,
+				A5BADC9D9A22085A20AF07C651304F08 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4EFED69D98053D2EFEE199BB13780A1D /* Build configuration list for PBXAggregateTarget "PhotoEditorSDK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BE68D5EA1392ADFEA7DBE2B3E0A3A749 /* Debug */,
+				C91161C40328ED276AF05A11AC4A81A6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A7B140FF3E074614E3CFFF252D34F23E /* Build configuration list for PBXNativeTarget "Pods-PhotoEditor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				636A2144026CD0658A5E0CDE9F3C83AF /* Debug */,
+				0B24B2E1802FB518B1F8D66114DCC04D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

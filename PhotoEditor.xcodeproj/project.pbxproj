@@ -3,50 +3,69 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 56;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		C4E5416EF8209F237764F04F /* Pods_PhotoEditor.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DBEE3E59EF167663DEB632F0 /* Pods_PhotoEditor.framework */; };
+		F9AC3BAE2ECF856500E7B733 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F9AC3BA52ECF856500E7B733 /* Assets.xcassets */; };
+		F9AC3BB02ECF856500E7B733 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F9AC3BA82ECF856500E7B733 /* LaunchScreen.storyboard */; };
+		F9AC3BB12ECF856500E7B733 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F9AC3BAA2ECF856500E7B733 /* Main.storyboard */; };
+		F9AC3BB22ECF856500E7B733 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9AC3BA42ECF856500E7B733 /* AppDelegate.swift */; };
+		F9AC3BB32ECF856500E7B733 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9AC3BAB2ECF856500E7B733 /* SceneDelegate.swift */; };
+		F9AC3BB42ECF856500E7B733 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9AC3BAC2ECF856500E7B733 /* ViewController.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		1D9CF6332DE35803CA7CEF58 /* Pods-PhotoEditor.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PhotoEditor.release.xcconfig"; path = "Target Support Files/Pods-PhotoEditor/Pods-PhotoEditor.release.xcconfig"; sourceTree = "<group>"; };
+		D3A69BC7940C9CE4DD37797E /* Pods-PhotoEditor.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PhotoEditor.debug.xcconfig"; path = "Target Support Files/Pods-PhotoEditor/Pods-PhotoEditor.debug.xcconfig"; sourceTree = "<group>"; };
+		DBEE3E59EF167663DEB632F0 /* Pods_PhotoEditor.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_PhotoEditor.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		F9AC3B8C2ECF855A00E7B733 /* PhotoEditor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PhotoEditor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F9AC3BA42ECF856500E7B733 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		F9AC3BA52ECF856500E7B733 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F9AC3BA62ECF856500E7B733 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F9AC3BA72ECF856500E7B733 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		F9AC3BA92ECF856500E7B733 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		F9AC3BAB2ECF856500E7B733 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		F9AC3BAC2ECF856500E7B733 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		F9AC3B9E2ECF855C00E7B733 /* Exceptions for "PhotoEditor" folder in "PhotoEditor" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = F9AC3B8B2ECF855A00E7B733 /* PhotoEditor */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		F9AC3B8E2ECF855A00E7B733 /* PhotoEditor */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				F9AC3B9E2ECF855C00E7B733 /* Exceptions for "PhotoEditor" folder in "PhotoEditor" target */,
-			);
-			path = PhotoEditor;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		F9AC3B892ECF855A00E7B733 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C4E5416EF8209F237764F04F /* Pods_PhotoEditor.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		5BAB040756C7804E546733B7 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				D3A69BC7940C9CE4DD37797E /* Pods-PhotoEditor.debug.xcconfig */,
+				1D9CF6332DE35803CA7CEF58 /* Pods-PhotoEditor.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		65F261C44ED847D6851A1134 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				DBEE3E59EF167663DEB632F0 /* Pods_PhotoEditor.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		F9AC3B832ECF855A00E7B733 = {
 			isa = PBXGroup;
 			children = (
-				F9AC3B8E2ECF855A00E7B733 /* PhotoEditor */,
+				F9AC3BAD2ECF856500E7B733 /* PhotoEditor */,
 				F9AC3B8D2ECF855A00E7B733 /* Products */,
+				5BAB040756C7804E546733B7 /* Pods */,
+				65F261C44ED847D6851A1134 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -58,6 +77,20 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		F9AC3BAD2ECF856500E7B733 /* PhotoEditor */ = {
+			isa = PBXGroup;
+			children = (
+				F9AC3BA42ECF856500E7B733 /* AppDelegate.swift */,
+				F9AC3BA52ECF856500E7B733 /* Assets.xcassets */,
+				F9AC3BA62ECF856500E7B733 /* Info.plist */,
+				F9AC3BA82ECF856500E7B733 /* LaunchScreen.storyboard */,
+				F9AC3BAA2ECF856500E7B733 /* Main.storyboard */,
+				F9AC3BAB2ECF856500E7B733 /* SceneDelegate.swift */,
+				F9AC3BAC2ECF856500E7B733 /* ViewController.swift */,
+			);
+			path = PhotoEditor;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -65,20 +98,17 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = F9AC3B9F2ECF855C00E7B733 /* Build configuration list for PBXNativeTarget "PhotoEditor" */;
 			buildPhases = (
+				0049CE0ACF98B179250E5540 /* [CP] Check Pods Manifest.lock */,
 				F9AC3B882ECF855A00E7B733 /* Sources */,
 				F9AC3B892ECF855A00E7B733 /* Frameworks */,
 				F9AC3B8A2ECF855A00E7B733 /* Resources */,
+				5B41C4EEB53BB03347631A92 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				F9AC3B8E2ECF855A00E7B733 /* PhotoEditor */,
-			);
 			name = PhotoEditor;
-			packageProductDependencies = (
-			);
 			productName = PhotoEditor;
 			productReference = F9AC3B8C2ECF855A00E7B733 /* PhotoEditor.app */;
 			productType = "com.apple.product-type.application";
@@ -99,6 +129,7 @@
 				};
 			};
 			buildConfigurationList = F9AC3B872ECF855A00E7B733 /* Build configuration list for PBXProject "PhotoEditor" */;
+			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -106,8 +137,6 @@
 				Base,
 			);
 			mainGroup = F9AC3B832ECF855A00E7B733;
-			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
 			productRefGroup = F9AC3B8D2ECF855A00E7B733 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -122,30 +151,99 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F9AC3BAE2ECF856500E7B733 /* Assets.xcassets in Resources */,
+				F9AC3BB02ECF856500E7B733 /* LaunchScreen.storyboard in Resources */,
+				F9AC3BB12ECF856500E7B733 /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		0049CE0ACF98B179250E5540 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-PhotoEditor-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		5B41C4EEB53BB03347631A92 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-PhotoEditor/Pods-PhotoEditor-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-PhotoEditor/Pods-PhotoEditor-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-PhotoEditor/Pods-PhotoEditor-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		F9AC3B882ECF855A00E7B733 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F9AC3BB22ECF856500E7B733 /* AppDelegate.swift in Sources */,
+				F9AC3BB32ECF856500E7B733 /* SceneDelegate.swift in Sources */,
+				F9AC3BB42ECF856500E7B733 /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXVariantGroup section */
+		F9AC3BA82ECF856500E7B733 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				F9AC3BA72ECF856500E7B733 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		F9AC3BAA2ECF856500E7B733 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				F9AC3BA92ECF856500E7B733 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin XCBuildConfiguration section */
 		F9AC3BA02ECF855C00E7B733 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = D3A69BC7940C9CE4DD37797E /* Pods-PhotoEditor.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = RQ9DN8WL4A;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = PhotoEditor/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -168,12 +266,14 @@
 		};
 		F9AC3BA12ECF855C00E7B733 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1D9CF6332DE35803CA7CEF58 /* Pods-PhotoEditor.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = RQ9DN8WL4A;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = PhotoEditor/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
